@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><link rel="stylesheet" href="style.css">
+<style>
+  body { width: 250px; }
+  main button { width: 100%; text-align: left; padding: 10px 12px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
+  kbd { font-size: 10px; color: var(--muted); }
+</style></head>
+<body>
+  <header><h1>📸 Captura Simple</h1></header>
+  <main>
+    <button data-c="visible">🖼 Lo que se ve <kbd>Alt+Shift+S</kbd></button>
+    <button data-c="entera">📜 Página entera <kbd>Alt+Shift+F</kbd></button>
+    <button data-c="zona">✂️ Elegir una zona</button>
+    <div class="muted small" id="estado"></div>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Tu captura</title><link rel="stylesheet" href="style.css">
+<style>
+  body { min-height: 100vh; }
+  .barra { position: sticky; top: 0; display: flex; gap: 8px; align-items: center; padding: 10px 16px; background: var(--bg); border-bottom: 1px solid var(--line); z-index: 2; flex-wrap: wrap; }
+  .barra h1 { margin-right: auto; }
+  .lienzo { padding: 20px; text-align: center; }
+  img { max-width: 100%; box-shadow: 0 8px 30px rgba(0,0,0,.5); border-radius: 4px; }
+  #msg { color: var(--ok); }
+</style></head>
+<body>
+  <div class="barra">
+    <h1>📸 Tu captura <span class="muted small" id="tam"></span></h1>
+    <span id="msg" class="small"></span>
+    <button id="copiar">📋 Copiar</button>
+    <button id="jpg">Descargar JPG</button>
+    <button id="png" class="primary">Descargar PNG</button>
+  </div>
+  <div class="lienzo"><img id="img" alt="captura"></div>
+  <script src="captura.js"></script>
+</body>
+</html>
